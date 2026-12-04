@@ -1,1 +1,48 @@
 
+BEGINNER DEVELOPER ECOSYSTEM PORTFOLIO
+QUESTION 1 – LINUX SYSTEM DOCUMENTATION
+
+1. OBJECTIVE
+To understand and execute basic Linux commands and
+collect system information using Git Bash.
+
+2. COMMANDS EXECUTED
+
+whoami
+Displays the current username.
+
+uname -a
+Displays operating system and kernel information.
+
+date
+Displays the current date and time.
+
+pwd
+Displays the present working directory.
+
+ls -la
+Displays files and directories, including hidden files.
+
+df -h
+Displays disk space information.
+
+3. WINDOWS ALTERNATIVES
+
+free -h
+Not available by default in Git Bash.
+Used PowerShell to check memory information.
+
+uptime
+Not available by default in Git Bash.
+Used PowerShell to check the last boot time.
+
+4. TOOLS USED
+- Git Bash
+- Windows PowerShell
+- GitHub
+
+5. CONCLUSION
+Successfully practised basic Linux commands and
+learned how to retrieve system information using
+Windows-compatible alternatives.
+
